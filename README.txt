@@ -13,3 +13,8 @@ Praktik Git dan GitHub telah berhasil dilakukan
 Repository local berhasil dihubungkan dengann repository remote menggunakan Git Remote
 
 File README.txt telah mengalami perubahan dan berhasil dikirim ke GitHub menggunakan perintah Git Push
+
+PERUBAHAN KETIGA
+
+Saya telah berhasil melalukan prpses clone repository
+Selanjutnya saya melakukkan full untuk mengambil perubahan terbaru dari repository GitHUb ke repository lokal
